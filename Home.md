@@ -1,1 +1,1 @@
-For details on the context for this utility, see https://github.com/Cloudyn/azure-enable-diagnostics/blob/master/EnableAzureDiagnostics.pdf
+For details on the context for this utility, see [EnableAzureDiagnostics.pdf](https://github.com/Cloudyn/azure-enable-diagnostics/blob/master/EnableAzureDiagnostics.pdf)
